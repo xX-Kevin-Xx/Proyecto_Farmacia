@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4fa;
+  color: #1a2639;
+  line-height: 1.6;
+}
+
+/* Animaciones mejoradas */
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(26, 38, 57, 0.25);
+  border-color: #1a2639 !important;
+}
+
+/* Estilo para el botón de compra */
+button:hover {
+  background-color: #0f4c75 !important;
+  transform: scale(1.05);
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2em !important;
+  }
+  
+  h2 {
+    font-size: 1.8em !important;
+  }
+  
+  .product-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  footer > div:first-child {
+    grid-template-columns: 1fr !important;
+    text-align: center !important;
+  }
+}
+
+/* Scroll personalizado */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e7ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a2639;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0f4c75;
+}
